@@ -8,7 +8,7 @@ git archive HEAD | tar -x -C "$W"
     export DEBIAN_FRONTEND=noninteractive; apt-get update -qq; apt-get install -y -qq --no-install-recommends python3 python3-pip python3-tk libpython3.10 binutils file curl ca-certificates > /dev/null 2>&1
     pip install -q pyinstaller==6.16.0 2> /dev/null
     pyinstaller --noconfirm --onedir --name eden-to-switch --add-data plugin:plugin --add-data CREDITS.md:. --hidden-import edenlib.window eden_to_switch.py > build.log 2>&1 || { tail -20 build.log; exit 1; }
-    A=AppDir; mkdir -p $A/usr; cp -r dist/eden-to-switch $A/usr/lib; cp README.md CREDITS.md LICENSE $A/; cp tools/icon.png $A/eden-to-switch.png
+    A=AppDir; mkdir -p $A/usr; cp -r dist/eden-to-switch $A/usr/lib; cp README.md README.es.md CREDITS.md LICENSE $A/; cp tools/icon.png $A/eden-to-switch.png
     printf "[Desktop Entry]\nType=Application\nName=eden-to-switch\nComment=Eden Project for the Switch game\nExec=eden-to-switch\nIcon=eden-to-switch\nCategories=AudioVideo;\nTerminal=false\n" > $A/eden-to-switch.desktop
     printf "#!/bin/sh\nexec \"\$(dirname \"\$(readlink -f \"\$0\")\")/usr/lib/eden-to-switch\" \"\$@\"\n" > $A/AppRun; chmod +x $A/AppRun
     curl -fsSL -o tool https://github.com/AppImage/appimagetool/releases/download/1.9.1/appimagetool-x86_64.AppImage; chmod +x tool

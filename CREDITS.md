@@ -1,7 +1,6 @@
-# Credits / Créditos
+# Credits
 
 This program only converts and downloads. Almost everything it puts on your console is other people's work. If you like it, thank **them**.
-Este programa solo convierte y descarga. Casi todo lo que pone en tu consola es trabajo de otras personas. Si te gusta, dales las gracias a **ellas**.
 
 ## Eden Project — https://gamebanana.com/mods/405848
 The songs, charts, videos, modules and the start screen with its voice. The program keeps their start screen on purpose: it is their work.
