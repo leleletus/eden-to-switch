@@ -1,0 +1,2 @@
+# Nothing to install: only Python 3.9 or later (with tkinter, for the window).
+# No hay nada que instalar: solo Python 3.9 o posterior (con tkinter, para la ventana).

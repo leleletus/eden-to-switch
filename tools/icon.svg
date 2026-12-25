@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><defs><linearGradient id="g" x2="1"><stop stop-color="#5fd3dc"/><stop offset="1" stop-color="#e98be0"/></linearGradient></defs>
+<rect x="8" y="8" width="240" height="240" rx="52" fill="url(#g)"/><g fill="#fff"><ellipse cx="86" cy="176" rx="26" ry="20"/><ellipse cx="164" cy="160" rx="26" ry="20"/><path d="M100 82l90-20v98h-14V96l-62 14v66h-14z"/></g></svg>

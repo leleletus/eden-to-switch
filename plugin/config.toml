@@ -1,0 +1,186 @@
+# =========================================================
+# MikuMikuSwitchPlugin - Global Configuration
+# Author: lsmsmx
+# =========================================================
+
+mods = true
+debug = false
+imgui = true
+
+# Priority list (Top is highest priority).
+# New mods found on SD are automatically appended here.
+priority = []
+
+[gameplay]
+# Master toggle for New Classics mod features
+new_classics = true
+# ExPatch (unlocks Extreme charts by default)
+ExPatch = true
+# Challenge Time mode: "enabled" (force all difficulties), "disabled" (completely off), "default" (vanilla)
+challenge_time = "default"
+# Skip all SEGA logos and intros srtaight to title screen
+skipAdv = false
+# Skip the two pages of notices the game shows at the start
+skip_notices = true
+# The bot: ZR in the song list makes the game play by itself (keeps no scores). Off: no key and no text for it
+bot_play = false
+# Removes Copyright & PV watermark text during playback
+remove_watermarks = true
+# Disables hand model scaling in PVs
+disable_hand_scaling = false
+# Disables PV lyrics display
+disable_lyrics = false
+# Forces Japanese region/language mode
+force_japanese = false
+# PS4 FTUI forced leftovers
+force_ft_ui = false
+# Touch-to-Sliders SUPPORT (two sticks all directions imitation with touchscreen)
+enable_touch = false
+# USB KEYBOARD SUPPORT
+# Notes / D-Pad: W, A, S, D / Arrows
+# Arcade Buttons: I, J, K, L
+# Left Stick: Q, E (Left / Right)
+# Right Stick: U, O (Left / Right)
+# Triggers: LeftShift/X (L), RightShift/M (R), LeftCtrl/Z/CapsLock (ZL), RightCtrl/,/;/Spacebar (ZR)
+# Menus: Esc/Enter/P (+), Tab (-), BackSpace (B)
+enable_keyboard = false
+# Sound Boost, 0 is no boost, 100 means <+ 10> to sound, infinite
+bgmBoost = 0
+btnBoost = 0
+seBoost = 0
+# Vocal-only mode when you set BGM to 0 (requires two sound channels)
+acapellaMode = false
+
+[graphics]
+# Disables ADP (Adaptive Performance) system completely [UNLOCKS FT] + auto -no_npr
+disable_adp = false
+# Enable Subsurface Scattering (SSS) for Future Tone style graphics
+enable_sss = false
+# Customization menu graphics in FT style 
+cstm_menu_ft_style = false
+# Enable Temporal Anti-Aliasing (TAA) PS4-style
+enable_taa = false
+# Anti-Aliasing mode: "mlaa", "fxaa", "off"
+anti_aliasing = "fxaa"
+# Texture Magnification Filter: "bilinear", "nearest", "sharpen_5tap", "sharpen_4tap", "cone_4tap", "cone_2tap", "default"
+mag_filter = "default"
+# Forces Future Tone Mode extra patches to get maximumly close to MM+
+extraFtGraphics = false
+# SSAA (Super Sampling) mode: "on", "off"
+ssaa_mode = "off"
+# Force Disables (true = Disabled, false = Vanilla Enabled)
+force_disable_reflections = false
+force_disable_shadows = false
+force_disable_self_shadow = false
+force_disable_DOF = false
+# No Movies can load
+noMV = false
+# Force movie_pv_type to NOT be FRONT for all vids (useful for PP tweaks) 
+backMV = false
+# Forces 2D mode (no 3D render) + static bg mode
+no3D = false
+# Exposure value multiplier: 0.0 to 4.0 (Default -1.0)
+exposure = -1.000000
+# Gamma correction: 0.0 to 2.0 (Set to -1.0 for game default)
+gamma = -1.000000
+# Tone Map Method: -1 (game default), 0 (YCC EXPONENT), 1 (RGB LINEAR), 2 (RGB LINEAR2), 3 (OFF)
+tone_map_method = -1
+# Saturate Coef: 0.0 to 1.0 (-1.0 for game default)
+saturate_coef = -1.000000
+# PSE Exposure modifier scale: 0.0 to 1.0 (-1.0 for game default)
+exposure_pse = -1.000000
+# Dim for PV: 0 to 100 dark strength (-1 for game default)
+dim = -1
+# FXAA Settings: 0.0 to 1.0 (Set to -1.0 for game default)
+fxaa_subpix = -1.000000
+fxaa_edge_threshold = -1.000000
+fxaa_edge_threshold_min = -1.000000
+
+# Sets internal target resolution: "hdtv720" (1280x720), "hdtv720_dbd" (1280x720), "hdtv1080" (1920x1080), "wqhd" (2560x1440), "wvga" (854x480), "qvga" (320x240), "vga" (640x480), "svga" (800x600), "xga" (1024x768), "wxga" (1280x768), "wxga_dbd" (1280x768), "uxga" (1600x1200), "wuxga" (1920x1200), "wqxga" (2560x1600), "default"
+game_res = "default"
+
+# Preset resolution toggles using predefined FT/AFT resolution patches
+ft_shadows = false
+ft_reflect = false
+ft_refract = false
+# Enables advanced mode: overrides FT presets with custom resolutions from advanced
+advanced_graphics = false
+
+[graphics.optimisations]
+# Enables 30 FPS rendering limits
+force_30fps_rendering = false
+# Resolution scaling factor (Stub for scale getter): 1.0, 0.9, 0.8, 0.675, 0.6, 0.5
+res_scaler = 1.0
+# No song lowers its 3D size (28 of the game's own do, to 0.56-0.75 in handheld). For a Switch 2
+full_resolution = false
+# Reflection quality multiplier: 0.0 to 1.0 (Default 1.0)
+reflection_quality = 1.000000
+# Shadow intensity/opacity multiplier: 0.0 to 1.4
+# WARNING: Setting shadow_intensity higher than 1.0 may break shadow rendering!
+shadow_intensity = 1.000000
+
+[graphics.advanced]
+# Individual custom resolutions (Active ONLY when advanced_graphics = true)
+shadow_map_1_w = 2048
+shadow_map_1_h = 2048
+shadow_viewport_w = 2048
+shadow_viewport_h = 512
+shadow_tex_1_w = 2048
+shadow_tex_1_h = 512
+shadow_tex_2_w = 1280
+shadow_tex_2_h = 720
+shadow_map_3_w = 2048
+shadow_map_3_h = 2048
+shadow_map_4_w = 2048
+shadow_map_4_h = 2048
+shadow_map_5_w = 512
+shadow_map_5_h = 512
+shadow_map_6_w = 512
+shadow_map_6_h = 512
+reflect_w = 1024
+reflect_h = 512
+refract_w = 1024
+refract_h = 512
+
+#                    HOTKEYS SHEET                  
+# [ Touchscreen->Mouse ]       : One/Two fingers
+# [ IMGUI ]
+#   - Hold Plus + Minus        : Toggle Debug Menu
+#   - Hold ZL + ZR             : Toggle Focus (Game <-> Menu)
+#   - LStick (+ Hold Y)        : Cursor move (+ Turbo speed)
+#   - ZL / ZR                  : Left Click / Right Click
+#   - Hold L3 + R3             : Toggle Input Overlay (Off/Gamepad/Keyboard)
+#   - Hold L3 + R3 + L         : Toggle Dimming Overlay
+#   - Hold L3 + R3 + R         : Toggle Volume Boost Overlay
+#   - Hold L3 + R3 + ZL        : Toggle BSS RAM Overlay
+#   - Hold L3 + R3 + ZR        : Toggle Resolution Scaler & Post Processing Overlay
+#   - Hold L3 + R3 + '+'       : Toggle FPS Counter Overlay
+#   - L3 (in RAM Overlay)      : Rescan RAM
+#   - F10                      : Toggle Keyboard Overlay
+#   - ZL in cstm menu          : Toggle New Classics Options window
+#   - ZR in pv_sel menu        : Toggle Autoplay (with bot_play = true)
+#   - ZR x2 in pv_sel menu     : Toggle NoMovie mode
+#   - L3+ZR in pv_sel menu     : Toggle 2D mode
+#   - '-' after choosing song  : Toggle Randomizer, control with X and ZL/ZR
+#   - Touch in pv_sel menu     : Jump to specific song
+#   - '+' in nsw_menu          : Open MMSP Help Window
+# [ FREECAM ]
+#   - L + R + Minus            : Toggle Freecam
+#   - D-Pad                    : Move Forward / Back / Left / Right
+#   - RStick                   : Rotate Camera (Yaw / Pitch)
+#   - Click R3                 : Turbo move speed
+#   - X / B                    : Up / Down (Elevation)
+#   - L / R                    : Zoom FOV
+#   - Hold Y + (L / R)         : Roll Camera (Tilt)
+# [ DEBUG MODE ]
+#   - L + R + Plus             : Toggle Debug Mode
+#   - L + R + D-Pad Down       : State -> DATA_TEST
+#   - L + R + D-Pad Up         : State -> TEST_MODE
+#   - L + R + D-Pad Right      : State -> MENU_SWITCH
+#   - L + R + D-Pad Left       : State -> CS_MENU
+#   - Click L3                 : Toggle Engine Mouse (LStick+Y: Move, ZL/ZR: Clicks)
+#   - Hold R3 + D-Pad Up/Down  : Select Debug Scene (Press A to load)
+
+[leftover]
+# Master toggle for FT UI (its dead so dont enable it)
+ft_ui = false
