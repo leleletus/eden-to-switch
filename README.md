@@ -89,12 +89,12 @@ Mods are always downloaded from their own page, and their author and credits are
 
 ## In the game
 
-In the song list, **L3** changes the Future Tone look. Voices: *Change Vocals* in the song's options.
+In the song list, **L3** changes the Future Tone look; the customization menu follows it, pictures included (the menu, tested in an emulator). Voices: *Change Vocals* in the song's options.
 
 On a Switch 2 everything is drawn at 1080p. On a Switch 1 the game lowers its resolution as always, and the Future Tone look draws its 3D at 75 % (`res_scaler` in `config.toml`).
 - **Mix Mode** only lists the songs that have notes for it: the game's own and its DLC's. The PC game has no Mix Mode, so no PC pack has them.
 - **At the start** each press of a button ends one part, and its voice: Eden Project's page, then SEGA's logo, then the opening movie. The third one leaves you at the title. Eden Project's page ends in white and goes down to black before SEGA's logo comes up.
-- **Lyrics**: they are shown as they are sung, in Latin letters (romaji), as the Switch game does with its own. Eden Project on the PC shows them translated into English. On a Switch 2 the result has two small mods, `lyrics_english` and `lyrics_japanese`: turn one on in nx2-flow (the game's options > *Mods*) to see those, and off to go back to romaji. On a Switch 1 choose them when converting (`--lyrics`).
+- **Lyrics**: they are shown as they are sung, in Latin letters (romaji), as the Switch game does with its own. Eden Project on the PC shows them translated into English. On a Switch 2 the result has two small mods, `lyrics_english` and `lyrics_japanese`: turn one on in nx2-flow (the game's options > *Mods*) to see those, and off to go back to romaji. On a Switch 1 choose them when converting (`--lyrics`). Lines too long for the game, which cuts them at 75 bytes, are shown whole and narrowed to fit the screen (tested in an emulator).
 - Melt -F2nd edition- is song 701 on the PC, a number the Switch game uses for Mix Mode's tutorial. Here it is 696, so both work.
 
 ## What has been tested
@@ -151,8 +151,8 @@ On a Switch 2 everything is drawn at 1080p. On a Switch 1 the game lowers its re
 ## Building it
 
 - **The program** needs no building: it is Python.
-- **AppImage**: `tools/build_appimage.sh 1.0.0`, with podman or docker.
-- **Windows `.exe`**: `tools/build_windows.sh 1.0.0`, on Linux with Wine; how is written at its top. On Windows, `pyinstaller` with the same options does it.
+- **AppImage**: `tools/build_appimage.sh 1.1.0`, with podman or docker.
+- **Windows `.exe`**: `tools/build_windows.sh 1.1.0`, on Linux with Wine; how is written at its top. On Windows, `pyinstaller` with the same options does it.
 - **The plugin** (`plugin/`): its code, and how to build it, are in [MikuMikuSwitchPlugin, branch `nx2-flow`](https://github.com/leleletus/MikuMikuSwitchPlugin/tree/nx2-flow). `subsdk9` is the plugin; on a Switch 2 the `.ips` is its other half, and the two must be of the same build.
 
 ## Credits and licence

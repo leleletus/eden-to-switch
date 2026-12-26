@@ -68,12 +68,12 @@ Los mods se descargan siempre de su propia página, y su autor y sus créditos q
 
 ## En el juego
 
-En la lista de canciones, **L3** cambia el aspecto Future Tone. Las voces están en *Change Vocals*, en las opciones de la canción.
+En la lista de canciones, **L3** cambia el aspecto Future Tone; el menú de personalización lo sigue, imágenes incluidas (el menú, probado en un emulador). Las voces están en *Change Vocals*, en las opciones de la canción.
 
 En una Switch 2 todo se dibuja a 1080p. En una Switch 1 el juego baja su resolución como siempre, y el aspecto Future Tone dibuja su 3D al 75 % (`res_scaler` en `config.toml`).
 - **Mix Mode** solo enseña las canciones que tienen notas para él: las del juego y sus DLC. El juego de PC no tiene Mix Mode, así que ningún pack de PC las trae.
 - **Al empezar**, cada pulsación acaba una parte y corta su voz: la pantalla de Eden Project, luego el logo de SEGA y luego el vídeo de apertura. Con la tercera llegas al título. La pantalla de Eden Project acaba en blanco y baja a negro antes de que salga SEGA.
-- **Letras**: salen como se cantan, en nuestro alfabeto (romaji), igual que hace el juego de Switch con las suyas. En PC, Eden Project las enseña traducidas al inglés. En una Switch 2 el resultado trae dos mods pequeños, `lyrics_english` y `lyrics_japanese`: activa uno en nx2-flow (opciones del juego > *Mods*) para verlas así, y apágalo para volver al romaji. En una Switch 1 se eligen al convertir (`--lyrics`).
+- **Letras**: salen como se cantan, en nuestro alfabeto (romaji), igual que hace el juego de Switch con las suyas. En PC, Eden Project las enseña traducidas al inglés. En una Switch 2 el resultado trae dos mods pequeños, `lyrics_english` y `lyrics_japanese`: activa uno en nx2-flow (opciones del juego > *Mods*) para verlas así, y apágalo para volver al romaji. En una Switch 1 se eligen al convertir (`--lyrics`). Las líneas demasiado largas para el juego, que las corta a los 75 bytes, salen enteras y se estrechan para que quepan (probado en un emulador).
 - Melt -F2nd edition- es la canción 701 en PC, un número que el juego de Switch usa para el tutorial de Mix Mode. Aquí es la 696, y funcionan las dos cosas.
 
 ## Qué está probado
@@ -130,8 +130,8 @@ El #177 ya está en el código de nx2-flow, pero entró después de salir la 0.9
 ## Cómo se compila
 
 - **El programa** no se compila: es Python.
-- **AppImage**: `tools/build_appimage.sh 1.0.0`, con podman o docker.
-- **El `.exe` de Windows**: `tools/build_windows.sh 1.0.0`, en Linux con Wine; al principio del archivo dice cómo. En Windows lo hace `pyinstaller` con las mismas opciones.
+- **AppImage**: `tools/build_appimage.sh 1.1.0`, con podman o docker.
+- **El `.exe` de Windows**: `tools/build_windows.sh 1.1.0`, en Linux con Wine; al principio del archivo dice cómo. En Windows lo hace `pyinstaller` con las mismas opciones.
 - **El plugin** (`plugin/`): su código, y cómo se compila, están en [MikuMikuSwitchPlugin, rama `nx2-flow`](https://github.com/leleletus/MikuMikuSwitchPlugin/tree/nx2-flow). `subsdk9` es el plugin; en Switch 2 el `.ips` es su otra mitad, y los dos tienen que ser de la misma compilación.
 
 ## Créditos y licencia
